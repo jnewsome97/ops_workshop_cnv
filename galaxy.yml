@@ -1,0 +1,30 @@
+---
+namespace: jnewsome97
+name: ops_workshop_cnv
+version: 1.0.0
+readme: README.md
+authors:
+  - Josh Newsome <jnewsome@redhat.com>
+description: >-
+  Custom workload roles for OpenShift Days Ops Track Workshop (CNV Multi-Cluster).
+  Contains workloads not available in agnosticd.core_workloads for the CNV-based
+  multi-cluster deployment with AWS SNO edge cluster.
+license_file: LICENSE
+tags:
+  - openshift
+  - kubernetes
+  - workshop
+  - cnv
+  - multi-cluster
+  - operations
+dependencies: {}
+repository: https://github.com/jnewsome97/ops_workshop_cnv
+documentation: https://github.com/jnewsome97/ops_workshop_cnv
+homepage: https://github.com/jnewsome97/ops_workshop_cnv
+issues: https://github.com/jnewsome97/ops_workshop_cnv/issues
+build_ignore:
+  - '*.tar.gz'
+  - .git
+  - .github
+  - .gitignore
+  - tests
